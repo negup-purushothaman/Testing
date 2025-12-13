@@ -1,0 +1,11 @@
+{
+  "browsers": [],
+  "drivers": [
+    {
+      "major_browser_version": "143",
+      "driver_name": "chromedriver",
+      "driver_version": "143.0.7499.42",
+      "driver_ttl": 1765627387
+    }
+  ]
+}
