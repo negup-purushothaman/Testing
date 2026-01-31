@@ -1,0 +1,19 @@
+2026-01-31T06:14:32.146957+05:30 0x00003898 <INFO> SingleThreadedWorkerWin: Waiting for Work on worker thread: TelemetryServiceWorker
+2026-01-31T06:14:32.183925+05:30 0x000015f0 <INFO> TelemetryService: Sampling rules from previous session recovered
+2026-01-31T06:14:32.192030+05:30 0x000015f0 <INFO> TelemetryService: InitOfficeDiagnosticLevel to OfficeDiagnosticLevel::Full
+2026-01-31T06:14:32.192030+05:30 0x000015f0 <INFO> BackgroundTaskBase: Registering msteamsupdate.exe as bgtask com server for task: TeamsTfwEcsTask
+2026-01-31T06:14:32.205861+05:30 0x000013a8 <INFO> EcsBackgroundTask: Starting ecs background task
+2026-01-31T06:14:32.206880+05:30 0x000013a8 <INFO> TelemetryService: Restored sampling rules from previous session
+2026-01-31T06:14:32.206880+05:30 0x000013a8 <INFO> vdi::VDIProvider: : VDIMode: 0000
+2026-01-31T06:14:32.218063+05:30 0x000013a8 <INFO> TelemetryService: No primary user detected during a SetUserTenantId Call, setting default tenant
+2026-01-31T06:14:32.223073+05:30 0x000013a8 <INFO> EcsSettings: Full build path /BuildSettings/WebView2Canary/x64/latestVersion
+2026-01-31T06:14:32.224073+05:30 0x000013a8 <INFO> EcsFetchCompletion: Ecs settings are already up to date
+2026-01-31T06:14:32.228591+05:30 0x000013a8 <INFO> EcsBackgroundTask: Completed ecs background task
+2026-01-31T06:14:32.229653+05:30 0x000015f0 <INFO> LogManager1ds: Starting FlushAndTeardown with 0 2P loggers
+2026-01-31T06:14:33.336114+05:30 0x000015f0 <INFO> LogManager1ds: Default logger teardown took 1,107ms, result: 0
+2026-01-31T06:14:33.336114+05:30 0x000015f0 <INFO> LogManager1ds: === FlushAndTeardown Summary ===
+2026-01-31T06:14:33.336114+05:30 0x000015f0 <INFO> LogManager1ds: Total duration: 1,107ms
+2026-01-31T06:14:33.336114+05:30 0x000015f0 <INFO> LogManager1ds: Default logger: 1,107ms
+2026-01-31T06:14:33.336114+05:30 0x000015f0 <INFO> LogManager1ds: Total 2P loggers: 0
+2026-01-31T06:14:33.337173+05:30 0x000015f0 <INFO> LogManager1ds: ===============================
+2026-01-31T06:14:33.337173+05:30 0x000015f0 <INFO> TelemetryService: Telemetry service stopped
